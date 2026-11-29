@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d288ee10_752d0921",
+        "filename": "BUILD",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1011323
+      },
+      "writtenOn": "2026-11-29T13:49:45Z",
+      "side": 1,
+      "message": "Nit: This can be removed: replaced by plugin attribute.",
+      "range": {
+        "startLine": 23,
+        "startChar": 0,
+        "endLine": 23,
+        "endChar": 35
+      },
+      "revId": "3161fcb21cfd12f3098800b524835052df2fe3ea",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e28327c_19d889c9",
+        "filename": "BUILD",
+        "patchSetId": 2
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1011323
+      },
+      "writtenOn": "2026-11-29T13:49:45Z",
+      "side": 1,
+      "message": "Nit: this can be removed (already done in gerrit_plugin_tests-macor).",
+      "range": {
+        "startLine": 26,
+        "startChar": 0,
+        "endLine": 26,
+        "endChar": 31
+      },
+      "revId": "3161fcb21cfd12f3098800b524835052df2fe3ea",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ]
+}
